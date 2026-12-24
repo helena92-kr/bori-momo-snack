@@ -1,0 +1,19 @@
+{
+  "id": "/bori-momo-snack",
+  "name": "보리모모 간식게임",
+  "short_name": "간식게임",
+  "description": "같은 간식 두 개를 붙여 보리모모 특식까지 키우는 퍼즐 게임",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FFF8EE",
+  "theme_color": "#FFF8EE",
+  "categories": ["games"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
